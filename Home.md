@@ -12,7 +12,7 @@ For example:
    123 Oak Avenue  
    Anytown, XX 54367-3478  
 
-While this is accurate, it may well not be the desired format for use of the annual holiday cards and it may be undesirable to maintain a separate entry for holiday card formatted version of the contact.
+While this is accurate, it may not be the desired format for annual holiday cards. Additionally, it may be undesirable to maintain a separate entry for a holiday card formatted version of the same contact.
 This application allows the user to select a source contact group, a related name, and a postal address.
 The related name, if used consistently for all contacts in the group, can be a string of any format. As such, you can specify the name to be: "The Smithe Family" or "John, Jane, Billy, & Sally Doe"
 
