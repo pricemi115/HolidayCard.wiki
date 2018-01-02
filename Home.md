@@ -14,7 +14,7 @@ For example:
 
 While this is accurate, it may not be the desired format for annual holiday cards. Additionally, it may be undesirable to maintain a separate entry for a holiday card formatted version of the same contact.
 This application allows the user to select a source contact group, a related name, and a postal address.
-The related name, if used consistently for all contacts in the group, can be a string of any format. As such, you can specify the name to be: "The Smithe Family" or "John, Jane, Billy, & Sally Doe"
+The related name, if used consistently for all contacts in the group, can be a string of any format. As such, you can specify the name to be: "The Smithe Family" or "Jane, John, Billy, & Sally Doe"
 
 This application works by populating a specified destination contact group where the selected related contact name is set to the last name (family name) of a temporary contact entry. The destination group can then be used to print the address labels. A great tutorial for using the Contacts app to print to address labels can be found [here](https://www.podfeet.com/blog/2017/12/labels-with-contacts/).
 
