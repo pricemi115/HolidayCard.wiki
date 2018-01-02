@@ -3,14 +3,14 @@ Welcome to the HolidayCard wiki!
 This is a macOS application that provides *temporary* contacts in the Apple Contacts application that can be printed on address labels. A perfect use for this application is the printing of labels for annual holiday cards.
 The issue is that the Contacts application is limited to the format of:
 
-   <first name> <last name>
-   <chosen postal address>
+    first_name last_name  
+    chosen_postal_address  
 
 For example:
 
-   John Doe
-   123 Oak Avenue
-   Anytown, XX 54367-3478
+   John Doe  
+   123 Oak Avenue  
+   Anytown, XX 54367-3478  
 
 While this is accurate, it may well not be the desired format for use of the annual holiday cards and it may be undesirable to maintain a separate entry for holiday card formatted version of the contact.
 This application allows the user to select a source contact group, a related name, and a postal address.
