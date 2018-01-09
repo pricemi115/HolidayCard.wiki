@@ -1,2 +1,2 @@
 * _container_: A repository for contact information. Examples of Apple *contact containers* are: *iCloud*, *On My Mac*, and *macOS Server*. Additionally, social media accounts can be containers: *Facebook*, *LinkedIn*, & *Twitter*.
-*  _contact_: (Also referred to as a _contact card_)  
+*  _contact_: (Also referred to as a _contact card_) Contact information for a specific person or entity. Examples of contact information fields are: name, postal address(es), phone number(s), email address(es), etc.
