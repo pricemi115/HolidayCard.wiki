@@ -2,6 +2,7 @@ The online documentation will refer to several concepts and data fields within t
 The following list of terms will be helpful in understanding the Holiday Card documentation.
 
 * _container_: A repository for contact information. Examples of Apple *contact containers* are: *iCloud*, *On My Mac*, and *macOS Server*. Additionally, social media and email provider accounts and can be containers: *Facebook*, *LinkedIn*, *Twitter*, *Google*, *Yahoo*, etc.
+* _group_: A contact group is a collection of contact entries within a container. One can think of a contact group as a way to filter the contact entries within a _container_.
 * _contact_: (Also referred to as a _contact card_) Contact information for a specific person or entity. Examples of contact information fields are: name, postal address(es), phone number(s), email address(es), etc.
 * _related name_: The Contacts app allows for optional custom text to be used to specify a name related to the contact entry. All of these related names are uniquely labeled and there are several label selections. Some of these include: *mother*, *father*, *child*, *friend*. You can create custom labels as well, for example: *Holiday Card Name*
 * _postal address_: As the name implies, the Contacts app allows for optional *snail mail* addresses for each contact entry. Like the _related names_, these addresses are associated with a label and the user can create custom labels, for example: *Holiday Card Mailing Address*
