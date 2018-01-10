@@ -1,0 +1,1 @@
+The destination view allows the user 
